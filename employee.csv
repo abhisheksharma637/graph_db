@@ -1,0 +1,21 @@
+emp_id,name,manager_id,dotted_manager_id,department,location
+1,Abhishek,, ,Executive,USA
+2,Rahul,1, ,Sales,USA
+3,Neha,2,8,Sales,India
+4,Amit,2,8,Sales,USA
+5,Sneha,3,9,Sales,India
+6,Karan,3,9,Sales,India
+7,Vikram,4,10,Sales,USA
+8,Pooja,1, ,Engineering,USA
+9,Arjun,8,2,Engineering,India
+10,Riya,8,2,Engineering,USA
+11,Manish,9,3,Engineering,India
+12,Kavya,9,3,Engineering,India
+13,Rohit,10,4,Engineering,USA
+14,Anjali,10,4,Engineering,USA
+15,Suresh,1, ,Finance,USA
+16,Meena,15, ,Finance,India
+17,Deepak,15, ,Finance,USA
+18,Tina,16,11,Finance,India
+19,Varun,16,11,Finance,India
+20,Alok,17,12,Finance,USA
